@@ -3,5 +3,5 @@
 This wiki covers the necessary knowledge and retrospective on the project progress.
 
 # Documentation
-**Test CI (v2):** This wiki covers the usage of test coverage.
+**Test CI (v2):** This [wiki](https://github.com/skaengus2012/REMINDER_ANDROID/wiki/Test-CI-(v2)) covers the usage of test coverage.
 
