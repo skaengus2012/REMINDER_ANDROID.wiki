@@ -2,5 +2,6 @@
 **Welcome** to the [REMINDER_ANDROID](https://github.com/skaengus2012/REMINDER_ANDROID) wiki!  
 This wiki covers the necessary knowledge and retrospective on the project progress.
 
-### Test CI (v2)
+# Documentation
+**Test CI (v2):** This wiki covers the usage of test coverage.
 
