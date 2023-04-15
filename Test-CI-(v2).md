@@ -58,9 +58,25 @@ Please provide the error message for reference:
 ### Variant sources duplication issue: 
 If there are multiple variants in Android with the same name of source code, only one code can be included in the coverage report.  
 For example, if there are classes with the same name `A` in `debug and release builds`, only one of the two variants will be included in the report.  
-To include all the code, it is necessary to use different names for multiple variants and to make the client depend on an interface.
+To include all the code, it is necessary to use different names for multiple variants and to make the client depend on an interface.  
 
-
+Please find the details of `HelloAndroidLibrary.kt` below:
+- [DebugHelloAndroidLibrary](https://github.com/skaengus2012/REMINDER_ANDROID/blob/v0.0.1/mylibrary/src/debug/kotlin/com/example/mylibrary/DebugHelloAndroidLibrary.kt)
+- [ReleaseHelloAndroidLibrary](https://github.com/skaengus2012/REMINDER_ANDROID/blob/v0.0.1/mylibrary/src/release/kotlin/com/example/mylibrary/ReleaseHelloAndroidLibrary.kt)
+```css
+mylibrary
+ └─ src
+     └─ debug
+         └─ kotlin
+             └─ com.example.mylibrary
+                 └─ html
+                     └─ DebugHelloAndroidLibrary.kt
+     └─ release
+         └─ kotlin
+             └─ com.example.mylibrary
+                 └─ html
+                     └─ ReleaseHelloAndroidLibrary.kt         
+```
 
 
 
