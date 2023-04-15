@@ -47,7 +47,16 @@ REMINADER_ANDROID
 
 ## Limitations
 
-### aggregation not support
+### Issue with AGP support for Jacoco aggregation
+`jacoco-report-aggregation` is not yet officially supported in AGP.  
+(Here is the [link](https://docs.gradle.org/current/userguide/jacoco_report_aggregation_plugin.html) for the reference)
+```
+The JaCoCo Report Aggregation plugin does not currently work with the com.android.application plugin.
+```
+
+So we created a [custom plugin](https://github.com/skaengus2012/REMINDER_ANDROID/blob/v0.0.1/build-logic/convention/src/main/kotlin/CoverageAggregationPlugin.kt) to aggregate coverage reports until AGP officially supports jacoco aggregation.  
+Let's try using this plugin until AGP supports jacoco aggregation.
+
 
 ### Kotlin version issue: 
 When applying Kotlin 1.8.20, an error occurs in the Android library dependency configuration.  
