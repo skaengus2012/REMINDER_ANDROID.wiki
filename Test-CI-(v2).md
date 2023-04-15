@@ -1,7 +1,7 @@
 We created `Test CI v2` to apply modularization.  
 If the Jacoco plugin is used for each module, the coverage of each module can be checked.
 
-### Plugins: 
+## Plugins
 By adding the plugin, it is possible to generate Jacoco reports.  
 Let's check the following plugin:
 ```
@@ -44,6 +44,22 @@ REMINADER_ANDROID
                      └─ index.html           // html report
                  └─ jacocoTestReport.xml     // xml report
 ```
+
+## Limitations
+
+### aggregation not support
+
+### Kotlin version issue: 
+When applying Kotlin 1.8.20, an error occurs in the Android library dependency configuration.  
+This issue should be further investigated when applying Kotlin 1.8.20 in [nowInAndroid](https://github.com/android/nowinandroid)  
+Please provide the error message for reference:    
+`The consumer was configured to find a component for use during runtime, preferably optimized for android, as well as attribute 'com.android.build.api.attributes.buildtypeattr' with value 'debug', attribute 'com.android.build.api.attributes.agpversionattr' with value '8.0.0', attribute 'org.jetbrains.kotlin.platform.type' with value 'androidjvm'. however we cannot choose between the following variants of project`
+
+### Variant sources duplication issue: 
+If there are multiple variants in Android with the same name of source code, only one code can be included in the coverage report.  
+For example, if there are classes with the same name `A` in `debug and release builds`, only one of the two variants will be included in the report.  
+To include all the code, it is necessary to use different names for multiple variants and to make the client depend on an interface.
+
 
 
 
