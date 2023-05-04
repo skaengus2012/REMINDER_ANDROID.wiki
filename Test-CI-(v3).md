@@ -37,4 +37,3 @@ All report can show on **codecov site**. 👉 [Go to codecove](https://app.codec
   
   
 <img width="838" alt="스크린샷 2023-05-05 오전 1 24 25" src="https://user-images.githubusercontent.com/8651334/236265418-58385d4a-a360-4bc9-bd8c-2a5007c951a0.png">
-/skaengus2012/REMINDER_ANDROID)
