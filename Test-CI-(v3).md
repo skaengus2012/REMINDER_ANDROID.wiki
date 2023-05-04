@@ -33,6 +33,8 @@ REMINADER_ANDROID
 ```
 
 By using the top-level `jacocoTestReport` command, it is possible to make reports of all modules.  
-All report can show on [codecov](https://app.codecov.io/gh
+All report can show on **codecov site**. 👉 [Go to codecove](https://app.codecov.io/gh/skaengus2012/REMINDER_ANDROID) 
+  
+  
 <img width="838" alt="스크린샷 2023-05-05 오전 1 24 25" src="https://user-images.githubusercontent.com/8651334/236265418-58385d4a-a360-4bc9-bd8c-2a5007c951a0.png">
 /skaengus2012/REMINDER_ANDROID)
